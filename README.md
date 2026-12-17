@@ -1,8 +1,17 @@
-# ISRWP1107-2607002-CLI
+#Praktikum CLI ISRWP1107
 
-Struktur direktori dan berkas latihan CLI:
-- 'dokumen/'
-- 'data/'
-- 'arsip/'
-- 'skrip/buat-struktur.sh'
-- 'log-error.md'
+Nama: Muhammad Khumaedi Aziz
+Nim: 2607002
+Kelas: A
+
+##Tujuan
+Menggunakan CLI untuk operasi berkas dan navigasi.
+
+##Struktur Folder
+- dokumen: berkas latihan awal
+- data: salinan berkas
+-arsip: berkas yang dipindahkan
+- skip: skrip bash sederhana
+
+##Perintah yang Dipelajari
+pwd, ls, cd, mkdir,touch,cat, cp, mv, find
